@@ -1,0 +1,363 @@
+/* ============================= */
+/* RESET BÁSICO */
+/* ============================= */
+ 
+*{
+    margin:0; /* remove margens padrão */
+    padding:0; /* remove espaçamentos padrão */
+    box-sizing:border-box; /* faz a largura considerar padding e borda */
+}
+ 
+/* ============================= */
+/* ESTILO GERAL */
+/* ============================= */
+ 
+body{
+    font-family:Arial, Helvetica, sans-serif; /* define a fonte principal */
+    background:#f3f3f3; /* cor de fundo da página */
+    color:#222; /* cor padrão do texto */
+}
+ 
+/* ============================= */
+/* LAYOUT PRINCIPAL */
+/* ============================= */
+ 
+.app{
+    display:flex; /* coloca sidebar e conteúdo lado a lado */
+    min-height:100vh; /* altura mínima da tela inteira */
+}
+ 
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+ 
+.sidebar{
+    width:270px; /* largura da barra lateral */
+    background:#ffffff; /* fundo branco */
+    padding:20px; /* espaçamento interno */
+    border-right:3px solid #9b27ff; /* linha roxa lateral */
+    position:sticky; /* mantém lateral fixa visualmente ao rolar */
+    top:0; /* encosta no topo */
+    height:100vh; /* altura total da tela */
+}
+ 
+.brand{
+    margin-bottom:30px; /* espaço abaixo da marca */
+}
+ 
+.logo{
+    font-size:26px; /* tamanho da letra/logo */
+    margin-bottom:5px; /* espaço abaixo */
+}
+ 
+.brand h1{
+    color:#7c1fff; /* cor roxa */
+    font-size:24px; /* tamanho do título */
+}
+ 
+.brand p{
+    font-size:14px; /* texto menor */
+    color:#555; /* cinza escuro */
+}
+ 
+/* ============================= */
+/* MENU LATERAL */
+/* ============================= */
+ 
+.menu{
+    display:flex; /* ativa flexbox */
+    flex-direction:column; /* coloca itens em coluna */
+    gap:10px; /* espaço entre os links */
+    margin-bottom:25px; /* espaço abaixo do menu */
+}
+ 
+.menu a{
+    text-decoration:none; /* remove sublinhado */
+    background:#eeeeee; /* fundo cinza claro */
+    color:#333; /* cor do texto */
+    padding:12px; /* espaçamento interno */
+    border-radius:8px; /* borda arredondada */
+    font-weight:bold; /* texto em negrito */
+    transition:0.3s; /* animação suave */
+}
+ 
+.menu a:hover{
+    background:#8c1eff; /* fundo roxo no hover */
+    color:white; /* texto branco */
+}
+ 
+/* ============================= */
+/* BOTÃO ADICIONAR */
+/* ============================= */
+ 
+.btn-add{
+    width:100%; /* ocupa toda a largura */
+    padding:12px; /* espaço interno */
+    background:#8c1eff; /* fundo roxo */
+    color:white; /* texto branco */
+    border:none; /* remove borda */
+    border-radius:8px; /* bordas arredondadas */
+    cursor:pointer; /* cursor de clique */
+    font-weight:bold; /* texto em negrito */
+}
+ 
+.btn-add:hover{
+    opacity:0.9; /* efeito de leve transparência */
+}
+ 
+/* ============================= */
+/* CONTEÚDO PRINCIPAL */
+/* ============================= */
+ 
+.content{
+    flex:1; /* ocupa o espaço restante */
+    padding:22px 28px; /* espaçamento interno */
+}
+ 
+/* ============================= */
+/* BANNER */
+/* ============================= */
+ 
+.hero{
+    height:220px; /* altura do banner */
+    background-image:url("../images/pascoa.jpg"); /* imagem de fundo */
+    background-size:cover; /* faz a imagem cobrir a área */
+    background-position:center; /* centraliza a imagem */
+    background-repeat:no-repeat; /* impede repetição */
+    border-radius:12px; /* bordas arredondadas */
+    margin-bottom:20px; /* espaço abaixo */
+}
+ 
+/* ============================= */
+/* CABEÇALHO PRINCIPAL */
+/* ============================= */
+ 
+.header-content{
+    margin-bottom:25px; /* espaço abaixo */
+}
+ 
+.header-content h2{
+    color:#6b1bd2; /* cor roxa */
+    margin-bottom:6px; /* espaço abaixo */
+    font-size:24px; /* tamanho da fonte */
+}
+ 
+.header-content p{
+    color:#444; /* cor cinza escura */
+    font-size:16px; /* tamanho do texto */
+}
+ 
+/* ============================= */
+/* GRID DOS CHOCOLATES */
+/* ============================= */
+ 
+.cards-grid{
+    display:grid; /* ativa grid */
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); /* colunas automáticas */
+    gap:15px; /* espaço entre os cards */
+    margin-bottom:35px; /* espaço abaixo */
+}
+ 
+/* ============================= */
+/* CARD DOS CHOCOLATES */
+/* ============================= */
+ 
+.card{
+    background:white; /* fundo branco */
+    padding:15px; /* espaço interno */
+    border-radius:10px; /* borda arredondada */
+    border:1px solid #ddd; /* borda cinza suave */
+}
+ 
+.card-top{
+    display:flex; /* coloca conteúdo e ações lado a lado */
+    justify-content:space-between; /* separa os itens */
+    align-items:flex-start; /* alinha no topo */
+    margin-bottom:10px; /* espaço abaixo */
+}
+ 
+.card h3{
+    margin-bottom:5px; /* espaço abaixo */
+}
+ 
+.card-subtitle{
+    color:#555; /* cor secundária */
+    margin-bottom:10px; /* espaço abaixo */
+}
+ 
+.badges{
+    display:flex; /* coloca as tags em linha */
+    flex-wrap:wrap; /* permite quebrar linha */
+    gap:8px; /* espaço entre tags */
+}
+ 
+.badge{
+    background:#eee; /* fundo da tag */
+    padding:5px 8px; /* espaço interno */
+    border-radius:6px; /* borda arredondada */
+    font-size:12px; /* tamanho menor */
+}
+ 
+.card-actions{
+    display:flex; /* organiza botões em linha */
+    gap:8px; /* espaço entre botões */
+}
+ 
+.icon-btn{
+    background:none; /* remove fundo */
+    border:none; /* remove borda */
+    cursor:pointer; /* cursor de clique */
+    font-size:18px; /* tamanho do ícone */
+}
+ 
+.btn-editar{
+    color:#8c1eff; /* cor roxa */
+}
+ 
+.btn-excluir{
+    color:red; /* cor vermelha */
+}
+ 
+/* ============================= */
+/* SEÇÕES DE TEXTO */
+/* ============================= */
+ 
+.secao{
+    background:white; /* fundo branco */
+    padding:20px; /* espaço interno */
+    border-radius:10px; /* borda arredondada */
+    margin-bottom:20px; /* espaço abaixo */
+    border:1px solid #ddd; /* borda suave */
+}
+ 
+.secao h2{
+    color:#6b1bd2; /* cor roxa */
+    margin-bottom:12px; /* espaço abaixo */
+}
+ 
+.secao p{
+    margin-bottom:10px; /* espaço abaixo */
+    line-height:1.6; /* espaçamento entre linhas */
+}
+ 
+/* ============================= */
+/* EQUIPE */
+/* ============================= */
+ 
+.equipe-grid{
+    display:grid; /* ativa grid */
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); /* colunas automáticas */
+    gap:15px; /* espaço entre cards */
+}
+ 
+.membro{
+    background:#f7f7f7; /* fundo mais claro */
+    border-radius:8px; /* borda arredondada */
+    padding:15px; /* espaço interno */
+}
+ 
+.membro h3{
+    color:#7c1fff; /* roxo */
+    margin-bottom:8px; /* espaço abaixo */
+}
+ 
+/* ============================= */
+/* MODAL */
+/* ============================= */
+ 
+.modal{
+    position:fixed; /* fixa na tela */
+    top:0; /* topo */
+    left:0; /* esquerda */
+    width:100%; /* largura total */
+    height:100%; /* altura total */
+    background:rgba(0,0,0,0.4); /* fundo escuro transparente */
+    display:flex; /* centraliza conteúdo */
+    justify-content:center; /* centraliza horizontalmente */
+    align-items:center; /* centraliza verticalmente */
+    padding:20px; /* espaço interno */
+}
+ 
+.hidden{
+    display:none; /* esconde o modal */
+}
+ 
+.modal-content{
+    background:white; /* fundo branco */
+    padding:20px; /* espaço interno */
+    border-radius:10px; /* borda arredondada */
+    width:100%; /* largura total disponível */
+    max-width:450px; /* largura máxima */
+}
+ 
+.modal-header{
+    display:flex; /* coloca título e botão lado a lado */
+    justify-content:space-between; /* separa os itens */
+    align-items:center; /* alinha verticalmente */
+    margin-bottom:15px; /* espaço abaixo */
+}
+ 
+.modal-header h3{
+    color:#6b1bd2; /* cor roxa */
+}
+ 
+.btn-fechar{
+    background:none; /* remove fundo */
+    border:none; /* remove borda */
+    font-size:28px; /* tamanho do x */
+    cursor:pointer; /* cursor de clique */
+}
+ 
+form label{
+    display:block; /* cada label em linha separada */
+    margin-bottom:5px; /* espaço abaixo */
+    font-weight:bold; /* negrito */
+}
+ 
+form input{
+    width:100%; /* largura total */
+    padding:10px; /* espaço interno */
+    margin-bottom:12px; /* espaço abaixo */
+    border:1px solid #ccc; /* borda */
+    border-radius:6px; /* bordas arredondadas */
+}
+ 
+.form-actions{
+    display:flex; /* coloca botões lado a lado */
+    justify-content:flex-end; /* alinha à direita */
+    gap:10px; /* espaço entre eles */
+}
+ 
+.btn-cancelar{
+    background:#ddd; /* fundo cinza */
+    border:none; /* remove borda */
+    padding:10px 14px; /* espaço interno */
+    border-radius:6px; /* borda arredondada */
+    cursor:pointer; /* cursor de clique */
+}
+ 
+.btn-salvar{
+    background:#8c1eff; /* fundo roxo */
+    color:white; /* texto branco */
+    border:none; /* remove borda */
+    padding:10px 14px; /* espaço interno */
+    border-radius:6px; /* borda arredondada */
+    cursor:pointer; /* cursor de clique */
+}
+ 
+/* ============================= */
+/* RESPONSIVIDADE */
+/* ============================= */
+ 
+@media (max-width: 900px){
+    .app{
+        flex-direction:column; /* em telas menores empilha tudo */
+    }
+ 
+    .sidebar{
+        width:100%; /* lateral ocupa largura total */
+        height:auto; /* altura automática */
+        position:relative; /* remove efeito fixo */
+    }
+}
+ 

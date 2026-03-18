@@ -1,0 +1,271 @@
+html
+<!DOCTYPE html>
+<!-- Informa ao navegador que este arquivo usa HTML5 -->
+ 
+<html lang="pt-BR">
+<!-- Início do documento HTML em português do Brasil -->
+ 
+<head>
+    <!-- Cabeçalho da página -->
+ 
+    <meta charset="UTF-8">
+    <!-- Permite acentos e caracteres especiais -->
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Faz a página funcionar melhor em celular e tablet -->
+ 
+    <title>Páscoa 2026</title>
+    <!-- Título da aba do navegador -->
+ 
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Conecta o arquivo CSS -->
+</head>
+ 
+<body>
+    <!-- Corpo da página -->
+ 
+    <div class="app">
+        <!-- Container principal que segura sidebar e conteúdo -->
+ 
+        <aside class="sidebar">
+            <!-- Barra lateral do site -->
+ 
+            <div class="brand">
+                <!-- Área do nome do projeto -->
+ 
+                <div class="logo">O</div>
+                <!-- Letra simulando um pequeno logo -->
+ 
+                <div>
+                    <!-- Bloco de textos da marca -->
+ 
+                    <h1>Páscoa 2026</h1>
+                    <!-- Nome principal -->
+ 
+                    <p>Controle de Chocolates</p>
+                    <!-- Subtítulo -->
+                </div>
+            </div>
+ 
+            <nav class="menu">
+                <!-- Menu lateral -->
+ 
+                <a href="#inicio">🏠 Início</a>
+                <!-- Link para a seção início -->
+ 
+                <a href="#sobre">📖 Sobre</a>
+                <!-- Link para a seção sobre -->
+ 
+                <a href="#missao">🎯 Missão</a>
+                <!-- Link para a seção missão -->
+ 
+                <a href="#equipe">👥 Equipe</a>
+                <!-- Link para a seção equipe -->
+ 
+                <a href="#contato">📞 Contato</a>
+                <!-- Link para a seção contato -->
+            </nav>
+ 
+            <button id="btnAdicionar" class="btn-add">
+                <!-- Botão para abrir o modal -->
+ 
+                + Adicionar Chocolate
+                <!-- Texto do botão -->
+            </button>
+        </aside>
+ 
+        <main class="content">
+            <!-- Área principal do site -->
+ 
+            <section class="hero" id="inicio">
+                <!-- Banner com imagem fixa -->
+            </section>
+ 
+            <section class="header-content">
+                <!-- Título principal da página -->
+ 
+                <h2>🐰 Chocolates de Páscoa</h2>
+                <!-- Título principal -->
+ 
+                <p>Gerencie seu estoque de chocolates para a Páscoa</p>
+                <!-- Texto de apoio -->
+            </section>
+ 
+            <section class="cards-grid" id="listaChocolates">
+                <!-- Área onde os cards dos chocolates serão criados pelo JavaScript -->
+            </section>
+ 
+            <section class="secao" id="sobre">
+                <!-- Seção Sobre -->
+ 
+                <h2>Sobre</h2>
+                <!-- Título da seção -->
+ 
+                <p>
+                    O projeto Páscoa 2026 foi criado para organizar de forma simples
+                    o controle de chocolates, ovos de Páscoa e demais produtos sazonais.
+                    A proposta é facilitar o cadastro, a visualização e a manutenção
+                    do estoque em uma interface amigável e moderna.
+                </p>
+ 
+                <p>
+                    Esse sistema pode ser usado em lojas, produções artesanais,
+                    bazares, projetos escolares e também como atividade prática
+                    para alunos que estão aprendendo HTML, CSS e JavaScript.
+                </p>
+            </section>
+ 
+            <section class="secao" id="missao">
+                <!-- Seção Missão -->
+ 
+                <h2>Missão</h2>
+                <!-- Título da seção -->
+ 
+                <p>
+                    Nossa missão é oferecer uma forma prática de organizar a produção
+                    e o estoque de chocolates de Páscoa, ajudando no controle de produtos,
+                    quantidades e preços.
+                </p>
+ 
+                <p>
+                    Além disso, o sistema foi pensado como um exemplo didático,
+                    permitindo que estudantes entendam conceitos de estrutura HTML,
+                    estilização com CSS e manipulação do DOM com JavaScript.
+                </p>
+            </section>
+ 
+            <section class="secao" id="equipe">
+                <!-- Seção Equipe -->
+ 
+                <h2>Equipe</h2>
+                <!-- Título da seção -->
+ 
+                <div class="equipe-grid">
+                    <!-- Grid da equipe -->
+ 
+                    <div class="membro">
+                        <!-- Card de membro -->
+ 
+                        <h3>Roberto</h3>
+                        <!-- Nome -->
+ 
+                        <p>Responsável pelo cadastro de produtos e atualização do estoque.</p>
+                        <!-- Descrição -->
+                    </div>
+ 
+                    <div class="membro">
+                        <!-- Card de membro -->
+ 
+                        <h3>Junior</h3>
+                        <!-- Nome -->
+ 
+                        <p>Responsável pela organização de preços, promoções e controle financeiro.</p>
+                        <!-- Descrição -->
+                    </div>
+ 
+                    <div class="membro">
+                        <!-- Card de membro -->
+ 
+                        <h3>Jose</h3>
+                        <!-- Nome -->
+ 
+                        <p>Responsável pelo atendimento ao cliente e acompanhamento de pedidos.</p>
+                        <!-- Descrição -->
+                    </div>
+                </div>
+            </section>
+ 
+            <section class="secao" id="contato">
+                <!-- Seção Contato -->
+ 
+                <h2>Contato</h2>
+                <!-- Título -->
+ 
+                <p><strong>Telefone:</strong> (61) 99999-0000</p>
+                <!-- Telefone -->
+ 
+                <p><strong>E-mail:</strong> contato@pascoa2026.com</p>
+                <!-- E-mail -->
+ 
+                <p><strong>Endereço:</strong> Rua dos Chocolates, 123 - Brasília/DF</p>
+                <!-- Endereço -->
+ 
+                <p>
+                    Entre em contato para encomendas, dúvidas sobre produtos
+                    ou informações sobre o estoque disponível.
+                </p>
+            </section>
+        </main>
+    </div>
+ 
+    <div id="modal" class="modal hidden">
+        <!-- Janela modal para cadastro e edição -->
+ 
+        <div class="modal-content">
+            <!-- Caixa do modal -->
+ 
+            <div class="modal-header">
+                <!-- Cabeçalho do modal -->
+ 
+                <h3 id="tituloModal">Adicionar Chocolate</h3>
+                <!-- Título do modal -->
+ 
+                <button id="fecharModal" class="btn-fechar">×</button>
+                <!-- Botão de fechar -->
+            </div>
+ 
+            <form id="formChocolate">
+                <!-- Formulário -->
+ 
+                <input type="hidden" id="indiceEdicao">
+                <!-- Campo oculto para guardar o índice do item que está sendo editado -->
+ 
+                <label for="nome">Nome do produto</label>
+                <!-- Rótulo do campo nome -->
+ 
+                <input type="text" id="nome" placeholder="Ex.: Ovo de Páscoa Premium" required>
+                <!-- Campo nome -->
+ 
+                <label for="tipo">Tipo do chocolate</label>
+                <!-- Rótulo do campo tipo -->
+ 
+                <input type="text" id="tipo" placeholder="Ex.: Chocolate ao Leite" required>
+                <!-- Campo tipo -->
+ 
+                <label for="peso">Peso (g)</label>
+                <!-- Rótulo do campo peso -->
+ 
+                <input type="number" id="peso" placeholder="300" required>
+                <!-- Campo peso -->
+ 
+                <label for="preco">Preço (R$)</label>
+                <!-- Rótulo do campo preço -->
+ 
+                <input type="number" id="preco" step="0.01" placeholder="45.90" required>
+                <!-- Campo preço -->
+ 
+                <label for="quantidade">Quantidade</label>
+                <!-- Rótulo do campo quantidade -->
+ 
+                <input type="number" id="quantidade" placeholder="15" required>
+                <!-- Campo quantidade -->
+ 
+                <div class="form-actions">
+                    <!-- Área dos botões -->
+ 
+                    <button type="button" id="btnCancelar" class="btn-cancelar">Cancelar</button>
+                    <!-- Botão cancelar -->
+ 
+                    <button type="submit" class="btn-salvar">Salvar</button>
+                    <!-- Botão salvar -->
+                </div>
+            </form>
+        </div>
+    </div>
+ 
+    <script src="js/script.js"></script>
+    <!-- Conecta o JavaScript -->
+</body>
+ 
+</html>
+ 
